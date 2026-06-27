@@ -101,7 +101,7 @@ textarea:focus {
 .radio-item:hover,
 .option-inline1:hover {
     border-color: var(--primary);
-    color: white;
+    color: black;
 }
 
 input[type="radio"],

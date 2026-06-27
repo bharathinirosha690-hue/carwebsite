@@ -437,6 +437,22 @@
     border-radius: 50px;
 }
 
+
+.company {
+    padding: 0px 5%;
+    background: var(--bg-dark);
+}
+
+
+
+
+
+
+
+
+
+
+
 .celebration-section {
     padding: 50px 5%;
     background: var(--bg-slate);

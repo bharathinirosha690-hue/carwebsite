@@ -203,6 +203,7 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
     gap: 30px;
+
 }
 
 .img-overlay-box {
@@ -232,6 +233,7 @@
     transform: translateY(20px);
     opacity: 0;
     transition: var(--transition);
+   
 }
 
 .img-overlay-box:hover img {
@@ -252,7 +254,7 @@
 
 .img-content p {
     font-size: 16px;
-    color: var(--text-main);
+     color: var(--primary);
 }
 
 /* REQUIREMENTS */
